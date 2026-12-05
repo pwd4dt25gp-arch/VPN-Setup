@@ -3,7 +3,7 @@
 </p>
 
 
-# ticket-lifecycle
+# Ticket-Lifecycle
 
 <h2>Environments and Technologies Used</h2>
 
