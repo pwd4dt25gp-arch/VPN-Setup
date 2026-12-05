@@ -1,18 +1,20 @@
 # ticket-lifecycle
 
-Environments and Technologies Used
+<h2>Environments and Technologies Used</h2>
 
-Microsoft Azure (Virtual Machines/Compute)
-Remote Desktop
-Internet Information Services (IIS)
+- Microsoft Azure (Virtual Machines/Compute)
+- Remote Desktop
+- Internet Information Services (IIS)
 
-Operating Systems Used
+<h2>Operating Systems Used </h2>
 
-Windows 10 Enterprise
+- Windows 10 Enterprise</b> (21H2)
 
-Ticket Lifecycle Stages
+<h2>Ticket Lifecycle Stages</h2>
 
-Intake
-Assignment and Communication
-Working the Issue
-Resolution
+- Intake
+- Assignment and Communication
+- Working the Issue
+- Resolution
+
+<h2>Lifecycle Stages</h2>
