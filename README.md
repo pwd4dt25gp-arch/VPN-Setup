@@ -35,17 +35,30 @@ What you see here is the start of the intake ticket where the client would compl
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1077" height="429" alt="image" src="https://github.com/user-attachments/assets/a2f7df97-6cc0-4db4-bbb6-828455d8ef43" />
+
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Here we see that the ticket has been created and assigned a ticket number 
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1800" height="1200" alt="image" src="https://github.com/user-attachments/assets/be6dceb0-ab9e-4816-a4aa-88f97d2d4b0a" />
+
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Here the ticket is being assigned to the appropriate person or team to fix the sign in issue 
 </p>
 <br />
+
+<p>
+<img width="1168" height="821" alt="image" src="https://github.com/user-attachments/assets/05781ff5-a4d0-482f-8684-beee81119a56" />
+
+</p>
+<br />
+This is where we start documenting the troubleshooting steps taken inside the ticket.
+</p>
+<br />
+
+<p>
