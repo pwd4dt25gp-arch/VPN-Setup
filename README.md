@@ -1,64 +1,77 @@
 <p align="center">
-<img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
+<img width="248" height="66" alt="Screenshot 2026-12-06 110406" src="https://github.com/user-attachments/assets/15b5ae33-8e72-4b20-892c-1b219e092167" />
 </p>
 
-<h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
-This tutorial outlines the lifecycle of a ticket from intake to resolution within the open-source help desk ticketing system osTicket.<br />
+<h1>VPN Set up</h1>
+This tutorial outlines the process of setting up and running a VPN.<br />
 
 
 <h2>Environments and Technologies Used</h2>
 
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop
-- Internet Information Services (IIS)
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10 Enterprise</b> (21H2)
+- Windows Version 11</b> (26H2)
 
-<h2>Ticket Lifecycle Stages</h2>
 
-- Intake
-- Assignment and Communication
-- Working the Issue
-- Resolution
+- Account Creation
+- VPN start up 
 
-<h2>Lifecycle Stages</h2>
+<h2>Account Creation</h2>
 
 <p>
-<img width="942" height="468" alt="image" src="https://github.com/user-attachments/assets/5a99a1b1-dcd4-4518-b5af-d31c401c0fb5" />
+<img width="1031" height="611" alt="Screenshot 2026-12-06 110016" src="https://github.com/user-attachments/assets/850e2cf4-fb4e-4648-b0b6-b149b6238bf5" />
 
 </p>
 <p>
-What you see here is the start of the intake ticket where the client would complete this to get the ticket to help desk so we can start the troubleshooting process 
+What you see here is the start of the account creation process, from here you will enter your email address and then click "Start using Proton VPN".
 </p>
 <br />
 
 <p>
-<img width="1077" height="429" alt="image" src="https://github.com/user-attachments/assets/a2f7df97-6cc0-4db4-bbb6-828455d8ef43" />
+<img width="1035" height="602" alt="Screenshot 2026-12-06 110129" src="https://github.com/user-attachments/assets/a3ea4ca2-cc6d-43f9-ade8-81490f4b32ed" />
+
 
 </p>
 <p>
-Here we see that the ticket has been created and assigned a ticket number 
+From there you will then create a password for your account.
 </p>
 <br />
 
 <p>
-<img width="1800" height="1200" alt="image" src="https://github.com/user-attachments/assets/be6dceb0-ab9e-4816-a4aa-88f97d2d4b0a" />
+<img width="781" height="566" alt="Screenshot 2026-12-06 111744" src="https://github.com/user-attachments/assets/7d2054eb-95be-46f8-860d-2a4e8f9cabba" />
+
 
 </p>
 <p>
-Here the ticket is being assigned to the appropriate person or team to fix the sign in issue 
+From there you will then proceed to download the program to your device and selecting which version you prefer to run.
 </p>
 <br />
 
 <p>
-<img width="1168" height="821" alt="image" src="https://github.com/user-attachments/assets/05781ff5-a4d0-482f-8684-beee81119a56" />
+<img width="593" height="459" alt="Screenshot 2026-12-06 111859" src="https://github.com/user-attachments/assets/4ce5193f-6961-478b-8d06-65094b30a6bd" />
+
 
 </p>
 <br />
-This is where we start documenting the troubleshooting steps taken inside the ticket.
+From there you can choose to either set up a Proton email account or just continue with the desktop shortcut as seen in my screenshot.
 </p>
 <br />
 
 <p>
+<img width="992" height="631" alt="Screenshot 2026-12-06 112002" src="https://github.com/user-attachments/assets/36886eb1-d69e-4a71-90e7-0088481d65cf" />
+
+</p>
+<br />
+You will then be prompted to sign in again 
+</p>
+<br />
+
+<p>
+<img width="986" height="545" alt="Screenshot 2026-12-06 112103" src="https://github.com/user-attachments/assets/a4cf753a-f8a8-4595-923e-844187eb8241" />
+
+</p>
+<br />
+Once you sign in you will then click the "Connect" option where you will assigned a VPN in the region where you're connected. 
