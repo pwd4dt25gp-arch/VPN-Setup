@@ -8,7 +8,7 @@ This tutorial outlines the process of setting up and running a VPN.<br />
 
 <h2>Environments and Technologies Used</h2>
 
-- Microsoft Azure (Virtual Machines/Compute)
+- Microsoft Azure (Virtual Machines/Computer)
 - Remote Desktop
 
 <h2>Operating Systems Used </h2>
